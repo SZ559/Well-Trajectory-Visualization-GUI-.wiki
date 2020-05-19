@@ -2,6 +2,8 @@
 
 ### Workflow
 
+Reference: https://www.atlassian.com/git/tutorials/comparing-workflows
+
 1. Get the most updated code
 
 ```shell
