@@ -29,7 +29,7 @@ Resolve the conflicts if possible.
 git pull
 git merge master
 ## solve conflicts... and commit
-git push --set-upstream origin dev
+git push -u origin dev
 ```
 
 5. Open a new pull request to ask for merging your updates to "master" branch.
