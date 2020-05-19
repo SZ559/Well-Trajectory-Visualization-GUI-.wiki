@@ -1,1 +1,47 @@
-tbc...
+
+
+### Workflow
+
+1. Get the most updated code
+
+```
+git clone git@github.com:SZ559/Well-Trajectory-Visualization-GUI-.git
+```
+
+2. Create your branch for development (ex: new "dev" branch)
+
+```
+cd Well-Trajectory-Visualization-GUI-
+git  checkout -b dev
+```
+
+3. Add new features, fix bugs, or do whatever you want in your branch, and commit
+
+```
+git add .
+git commit -m "your commit message"
+```
+
+4. Before pushing your updates to remote, pull the most updated "master" branch and merge to your "dev" branch.
+Resolve the conflicts if possible.
+
+```
+git pull
+git merge master
+## solve conflicts... and commit
+git push --set-upstream origin dev
+```
+
+5. Open a new pull request to ask for merging your updates to "master" branch.
+Remember that if the pull request is merged, your remote "dev" branch will also be deleted.
+
+6. When updates are merged, change local branch to "master", pull new updates and checkout new development branch from the updated "master" branch.
+
+```
+git checkout master
+git pull
+git branch -d dev
+git checkout -b dev
+```
+
+7. repeat steps 3-6.
