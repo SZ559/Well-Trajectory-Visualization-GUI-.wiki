@@ -4,32 +4,35 @@
 
 1. Get the most updated code
 
-```
-git clone git@github.com:SZ559/Well-Trajectory-Visualization-GUI-.git
+```shell
+$ git clone git@github.com:SZ559/Well-Trajectory-Visualization-GUI-.git
 ```
 
 2. Create your branch for development (ex: new "dev" branch)
 
-```
-cd Well-Trajectory-Visualization-GUI-
-git  checkout -b dev
+```shell
+$ cd Well-Trajectory-Visualization-GUI-
+$ git checkout -b dev
 ```
 
 3. Add new features, fix bugs, or do whatever you want in your branch, and commit
 
-```
-git add .
-git commit -m "your commit message"
+```shell
+$ git add .
+$ git commit -m "your commit message"
 ```
 
 4. Before pushing your updates to remote, pull the most updated "master" branch and merge to your "dev" branch.
 Resolve the conflicts if possible.
 
-```
-git pull
-git merge master
-## solve conflicts... and commit
-git push -u origin dev
+```shell
+$ git pull --rebase origin master
+
+## resolve conflicts... and commit
+$ git add <changed-files>
+$ git rebase --continue
+
+$ git push -u origin dev
 ```
 
 5. Open a new pull request to ask for merging your updates to "master" branch.
