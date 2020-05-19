@@ -44,4 +44,4 @@ git branch -d dev
 git checkout -b dev
 ```
 
-7. repeat steps 3-6.
+7. Repeat steps 3-6.
