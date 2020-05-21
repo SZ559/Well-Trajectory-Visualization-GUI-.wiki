@@ -1,3 +1,5 @@
+![Design details](https://github.com/SZ559/Well-Trajectory-Visualization-GUI-/blob/master/Documents/UI/drawing.png)
+
 ### Tab Header
 
 `sizeOfCloseIcon = tab.Height - 2 * verticalPaddingForCloseIcon`
