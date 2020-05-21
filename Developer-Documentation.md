@@ -51,18 +51,7 @@ git checkout -b dev
 
 7. Repeat steps 3-6.
 
-### Drawing Tab Page
+### Technical Details
+- [Drawing tab page](https://github.com/SZ559/Well-Trajectory-Visualization-GUI-/wiki/Drawing-Tab-Page)
 
-#### Tab Header
 
-`sizeOfCloseIcon = tab.Height - 2 * verticalPaddingForCloseIcon`
-`tabHeaderName.Width = tab.Width - leftPadding - middleMargin - rightPadding - sizeOfCloseIcon`
-`tabHeaderName.Height = tab.Height - 2 * verticalPaddingForHeaderName`
-
-#### View Panel
-
-To calculate the scaling factor of trajectory, imagine using the smallest cuboid (`cubT`) to hold the trajectory in 3D space.
-The three panels also form as a cuboid (`cubP`) with same length and width. 
-And then calculate the scaling factor by shrinking or magnifying `cubT` as much as possible to be fitly holed up by `cubP`.
-
-In our case, 
