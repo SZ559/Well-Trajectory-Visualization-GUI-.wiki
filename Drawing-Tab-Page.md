@@ -12,6 +12,6 @@
 
 To calculate the scaling factor of trajectory, imagine using the smallest cuboid (`cubT`) to hold the trajectory in 3D space.
 The three panels also form as a cuboid (`cubP`) with same length and width. 
-And then calculate the scaling factor by shrinking or magnifying `cubT` as much as possible to be fitly holed up by `cubP`.
+And then calculate the scaling factor by shrinking or magnifying `cubT` as much as possible to be fitly holded up by `cubP`.
 
 In our case, 
