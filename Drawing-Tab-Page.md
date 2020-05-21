@@ -1,7 +1,9 @@
 ### Tab Header
 
 `sizeOfCloseIcon = tab.Height - 2 * verticalPaddingForCloseIcon`
+
 `tabHeaderName.Width = tab.Width - leftPadding - middleMargin - rightPadding - sizeOfCloseIcon`
+
 `tabHeaderName.Height = tab.Height - 2 * verticalPaddingForHeaderName`
 
 ### View Panel
