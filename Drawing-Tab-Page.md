@@ -1,4 +1,4 @@
-![Design details](https://github.com/SZ559/Well-Trajectory-Visualization-GUI-/blob/master/Documents/UI/drawing.png)
+[Design details](https://github.com/SZ559/Well-Trajectory-Visualization-GUI-/blob/master/Documents/UI/drawing.png)
 
 ### Tab Header
 
