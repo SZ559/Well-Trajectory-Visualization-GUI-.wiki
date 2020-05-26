@@ -30,7 +30,7 @@ Resolve the conflicts if possible.
 ```shell
 $ git pull --rebase origin master
 
-## resolve conflicts... and commit
+## resolve conflicts... and continue
 $ git add <changed-files>
 $ git rebase --continue
 
