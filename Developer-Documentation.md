@@ -51,6 +51,10 @@ git checkout -b dev
 
 7. Repeat steps 3-6.
 
+
+**Rules to follow**: 
+- pull the most updated code regularly/daily - step 4
+
 ### Technical Details
 - [Drawing tab page](https://github.com/SZ559/Well-Trajectory-Visualization-GUI-/wiki/Drawing-Tab-Page)
 
