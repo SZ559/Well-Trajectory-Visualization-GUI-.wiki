@@ -15,3 +15,22 @@ The three panels also form as a cuboid (`cubP`) with same length and width.
 And then calculate the scaling factor by shrinking or magnifying `cubT` as much as possible to be fitly holded up by `cubP`.
 
 In our case, 
+
+```csharp
+        Single zoomInAxisParameter
+        {
+            get
+            {
+                float zoomInAxisParameter;
+                if (zoomZ * (Width - leftPaddingX - rightPaddingX) > zoomXY * (Height - 2 * paddingY - spaceHeightForViewName))
+                {
+                    zoomInAxisParameter = (Height - 2 * paddingY - spaceHeightForViewName) / zoomZ;
+                }
+                else
+                {
+                    zoomInAxisParameter = (Width - leftPaddingX - rightPaddingX) / zoomXY;
+                }
+                return zoomInAxisParameter;
+            }
+        }
+```
