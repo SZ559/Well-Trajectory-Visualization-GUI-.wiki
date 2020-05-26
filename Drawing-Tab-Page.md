@@ -17,20 +17,20 @@ And then calculate the scaling factor by shrinking or magnifying `cubT` as much 
 In our case, 
 
 ```csharp
-        Single zoomInAxisParameter
+Single zoomInAxisParameter
+{
+    get
+    {
+        float zoomInAxisParameter;
+        if (zoomZ * (Width - leftPaddingX - rightPaddingX) > zoomXY * (Height - 2 * paddingY - spaceHeightForViewName))
         {
-            get
-            {
-                float zoomInAxisParameter;
-                if (zoomZ * (Width - leftPaddingX - rightPaddingX) > zoomXY * (Height - 2 * paddingY - spaceHeightForViewName))
-                {
-                    zoomInAxisParameter = (Height - 2 * paddingY - spaceHeightForViewName) / zoomZ;
-                }
-                else
-                {
-                    zoomInAxisParameter = (Width - leftPaddingX - rightPaddingX) / zoomXY;
-                }
-                return zoomInAxisParameter;
-            }
+            zoomInAxisParameter = (Height - 2 * paddingY - spaceHeightForViewName) / zoomZ;
         }
+        else
+        {
+            zoomInAxisParameter = (Width - leftPaddingX - rightPaddingX) / zoomXY;
+        }
+        return zoomInAxisParameter;
+    }
+}
 ```
