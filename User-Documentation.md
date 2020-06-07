@@ -29,10 +29,16 @@ New double-clicked node will occupy the original position of preview trajectory 
 Three-views of trajectory are drawn by default in one tab for one trajectory.
 
 ### Zoom
+
 User can use mouse wheel to zoom in/out the view of trajectory, dragging is also supported.
 
 Besides, when 'CTRL' key is pressed, user can use mouse to choose an area (rectangle) to zoom in/out.
 Selecting the whole plotting region is same as resetting the zoom through the tool bar item.
+
+### Save to figures
+
+Use menu bar items or tool bar item to save the views of different projection direction to figures.
+Bitmap, JPEG and PNG formats are supported.
 
 ### Others
 
