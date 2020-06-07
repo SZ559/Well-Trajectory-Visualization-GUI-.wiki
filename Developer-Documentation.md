@@ -1,4 +1,16 @@
+### Prerequisites
 
+- Visual Studio
+- MongoDB
+- .NET Framework
+
+The project is built upon the 3-tier software design architecture:
+- Presentation layer, see directory 'GUI'
+- Business Logic layer, see directory 'BLLayer'
+- Data Access layer, see directory 'Database'
+- Entities, see directory 'ValueObject'
+
+Besides, directory 'UnitTests' is for saving unit test code and test data files.
 
 ### Workflow
 
