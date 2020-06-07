@@ -1,6 +1,8 @@
 ## Load File
 
-Menu button or Tool button is available for loading data files, also shortcut key `Ctrl+Shift+O` is set for convenience of users.
+Menu button or Tool button is available for loading data files, also shortcut key `CTRL+SHIFT+O` is set for convenience of users.
+
+When file is loaded, the trajectory is also imported to database and is shown as a tree node in the tree view.
 
 ## Tree Node Click
 
@@ -19,3 +21,13 @@ New double-clicked node will occupy the original position of preview trajectory 
 ## Tab page
 
 Three-views of trajectory are drawn by default in one tab for one trajectory.
+
+### Zoom
+User can use mouse wheel to zoom in/out the view of trajectory, dragging is also supported.
+
+Besides, when 'CTRL' key is pressed, user can use mouse to choose an area (rectangle) to zoom in/out.
+Selecting the whole plotting region is same as resetting the zoom through the tool bar item.
+
+### Others
+
+User can choose whether to add annotation for data points, highlight sharpest point(s) or convert view to another distance unit, all through the menu bar items.
