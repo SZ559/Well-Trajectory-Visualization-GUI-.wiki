@@ -4,15 +4,21 @@ Menu button or Tool button is available for loading data files, also shortcut ke
 
 When file is loaded, the trajectory is also imported to database and is shown as a tree node in the tree view.
 
-## Tree Node Click
+## Tree View
 
-### Single click
+User can select node to view the trajectory, and delete the node through tool bar item, which also delete the trajectory in the database.
+
+A search textbox is added for user to filter those trajectories whose well name or trajectory name matches the text inside.
+
+### Tree Node click
+
+#### Single click
 
 This is set for preview of trajectory.
 
 New single-clicked node will occupy the original position of preview trajectory tab.
 
-### Double click
+#### Double click
 
 This is set of confirming to open the view of trajectory.
 
