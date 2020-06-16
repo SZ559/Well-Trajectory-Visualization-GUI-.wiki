@@ -39,4 +39,11 @@ Using orthogonal projection here, the result is simply the vector(3d_vector.X, 3
 
 Normalize screen coordinates to NDC first, and the change to raster coordinates.
 
+```csharp
+var normalizedX = (point.X + sizeOfScreen / 2) / sizeOfScreen;
+var normalizedY = (point.Y + sizeOfScreen / 2) / sizeOfScreen;
+var rasterX = Math.Floor(normalizedX * widthOfCanvas);
+var rasterY = Math.Floor((1 - normalizedY) * heightOfCanvas);
+```
+
 ![screen_to_ndc_to_raster](https://www.scratchapixel.com/images/upload/perspective-matrix/canvascoordsys.png?)
