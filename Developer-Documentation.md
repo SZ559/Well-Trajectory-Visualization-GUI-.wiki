@@ -69,6 +69,6 @@ git checkout -b dev
 
 ### Technical Details
 
-- [Drawing three-view panels](https://github.com/SZ559/Well-Trajectory-Visualization-GUI-/wiki/Drawing-Tab-Page)
+- [Drawing three-view panels](https://github.com/SZ559/Well-Trajectory-Visualization-GUI-/wiki/Drawing-Three-view-Panels)
 
 
