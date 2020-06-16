@@ -37,7 +37,7 @@ Using orthogonal projection here, the result is simply the vector(3d_vector.X, 3
 
 ### Screen to NDC to Raster
 
-Normalize screen coordinates to NDC first, and the change to raster coordinates.
+Normalize screen coordinates to NDC first, and then change to raster coordinates.
 
 ```csharp
 var normalizedX = (point.X + sizeOfScreen / 2) / sizeOfScreen;
