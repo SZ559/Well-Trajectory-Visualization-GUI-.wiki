@@ -70,5 +70,5 @@ git checkout -b dev
 ### Technical Details
 
 - [Drawing three-view panels](https://github.com/SZ559/Well-Trajectory-Visualization-GUI-/wiki/Drawing-Three-view-Panels)
-
+- [Project 3D trajectory to 2D)](https://github.com/SZ559/Well-Trajectory-Visualization-GUI-/wiki/Project-3D-trajectory-to-2D)
 
