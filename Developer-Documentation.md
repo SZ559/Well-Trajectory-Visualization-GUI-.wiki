@@ -68,6 +68,7 @@ git checkout -b dev
 - pull the most updated code regularly/daily - step 4
 
 ### Technical Details
-- [Drawing tab page](https://github.com/SZ559/Well-Trajectory-Visualization-GUI-/wiki/Drawing-Tab-Page)
+
+- [Drawing three-view panels](https://github.com/SZ559/Well-Trajectory-Visualization-GUI-/wiki/Drawing-Tab-Page)
 
 
